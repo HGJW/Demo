@@ -1,0 +1,34 @@
+# 智能家居助手项目依赖清单
+
+# Web 框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# LangChain 核心库
+langchain>=0.1.0
+langgraph>=0.0.20
+
+# LangChain 集成
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+
+# 向量数据库（使用 0.4.x 版本以避免兼容性问题）
+chromadb==0.4.22
+
+# Embeddings
+dashscope
+
+# 数据验证
+pydantic>=2.5.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 其他依赖
+requests>=2.31.0
+
+# NumPy（使用 1.x 版本以避免兼容性问题）
+numpy<2.0
+
+# ONNX Runtime（使用 1.16.0 以避免 DLL 加载问题）
+onnxruntime==1.16.0

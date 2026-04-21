@@ -1,0 +1,1 @@
+invalid type: string "设备ID: light.kitchen\n设备名称: 厨房灯\n设备类型: 灯光\n位置: 厨房\n支持的操作:\n- turn_on: 打开灯光\n- turn_off: 关闭灯光\n- set_brightness: 设置亮度（范围: 0-100，默认: 100）\n使用方法: \"打开厨房灯\"、\"把厨房灯开到最亮\"\n注意事项: 厨房操作时建议保持高亮度（80-100）以确保安全", expected f

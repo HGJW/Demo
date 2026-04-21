@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "role": "user",
+    "message": "开灯",
+    "timestamp": "2026-04-17T16:36:58.706342"
+  },
+  {
+    "id": 2,
+    "role": "assistant",
+    "message": "We are not liable for any loss or damage caused by any reliance on the information provided",
+    "timestamp": "2026-04-17T16:37:10.528144"
+  }
+]
